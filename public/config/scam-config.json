@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "version": 227,
-    "updatedAt": "2026-12-25T11:15:45Z",
+    "version": 228,
+    "updatedAt": "2026-12-26T10:45:12Z",
     "note": "Auto-updated daily by GitHub Actions. Manual overrides in manualPhishingDomains / greek sections."
   },
   "legitimateDomains": [
